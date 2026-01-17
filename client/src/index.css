@@ -16,3 +16,14 @@ body{
   color: white;
   background-color: #09090B;
 }
+.no-scrollbar{
+  scrollbar-width: none;
+}
+
+input::-webkit-outer-spin-button,input::-webkit-inner-spin-button{
+  -webkit-appearance: none;
+}
+
+::-webkit-calander-picker-indicator{
+  filter: invert(1);
+}

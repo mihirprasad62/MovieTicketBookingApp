@@ -1,0 +1,60 @@
+# --- Node & dependencies ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+
+# --- Environment & config files ---
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- Logs ---
+logs
+*.log
+log.txt
+*.out
+*.err
+
+# --- Build & dist files ---
+dist/
+build/
+.cache/
+.next/
+out/
+coverage/
+
+# --- VS Code & IDE settings ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# --- Temporary files ---
+tmp/
+temp/
+*.tmp
+
+# --- Uploads or public data ---
+uploads/
+public/uploads/
+*.bak
+*.orig
+
+# --- TypeScript build artifacts (if used) ---
+*.tsbuildinfo
+
+# --- Misc ---
+*.local

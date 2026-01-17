@@ -4,6 +4,7 @@ import { ArrowRight, Calendar1Icon, ClockIcon } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
 
 const HeroSection = () => {
+    // state for navigation 
      const navigate=useNavigate()
   return (
     <>
